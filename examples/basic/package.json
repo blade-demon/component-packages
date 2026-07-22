@@ -1,0 +1,16 @@
+{
+  "name": "@companyname/components-demo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@companyname/button": "workspace:*",
+    "@companyname/card": "workspace:*",
+    "react": "15.7.0",
+    "react-dom": "15.7.0"
+  }
+}

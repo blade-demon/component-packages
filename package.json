@@ -1,0 +1,26 @@
+{
+  "name": "companyname-react-components",
+  "version": "0.1.0",
+  "private": true,
+  "description": "React 15 compatible component library workspace.",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "pnpm --recursive --filter \"./packages/*\" run build",
+    "typecheck": "pnpm --recursive --filter \"./packages/*\" run typecheck",
+    "demo": "pnpm run build && pnpm --filter @companyname/components-demo run dev",
+    "demo:build": "pnpm run build && pnpm --filter @companyname/components-demo run build",
+    "demo:webpack4": "pnpm run build && pnpm --filter @companyname/webpack4-demo run dev",
+    "demo:webpack4:build": "pnpm run build && pnpm --filter @companyname/webpack4-demo run build"
+  },
+  "devDependencies": {
+    "@types/node": "14.18.63",
+    "@types/react": "15.0.30",
+    "@types/react-dom": "15.5.1",
+    "react": "15.7.0",
+    "react-dom": "15.7.0",
+    "typescript": "4.9.5",
+    "vite": "2.9.18"
+  }
+}

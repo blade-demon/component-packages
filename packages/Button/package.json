@@ -1,0 +1,26 @@
+{
+  "name": "@companyname/button",
+  "version": "0.1.0",
+  "description": "React 15 compatible Button with automatically linked CSS.",
+  "main": "dist/cjs/index.js",
+  "module": "dist/es/index.js",
+  "types": "dist/types/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": true,
+  "scripts": {
+    "clean": "node ../../scripts/clean-package.cjs",
+    "build": "pnpm run clean && tsc --emitDeclarationOnly && vite build --mode es && vite build --mode cjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "react": ">=15.0.0 <16.0.0",
+    "react-dom": ">=15.0.0 <16.0.0"
+  },
+  "engines": {
+    "node": ">=14.18.0"
+  },
+  "license": "MIT"
+}

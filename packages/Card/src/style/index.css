@@ -1,0 +1,70 @@
+.company-card {
+  box-sizing: border-box;
+  color: #1f2937;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.company-card *,
+.company-card *::before,
+.company-card *::after {
+  box-sizing: border-box;
+}
+
+.company-card--bordered {
+  border: 1px solid #e5e7eb;
+}
+
+.company-card__head {
+  display: flex;
+  min-height: 52px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.company-card__title {
+  overflow: hidden;
+  color: #111827;
+  font-size: 16px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.company-card__extra {
+  flex: none;
+  margin-left: 16px;
+}
+
+.company-card__body {
+  padding: 20px;
+}
+
+.company-card__skeleton span {
+  display: block;
+  height: 12px;
+  margin: 10px 0;
+  overflow: hidden;
+  background: linear-gradient(90deg, #f3f4f6 25%, #e5e7eb 37%, #f3f4f6 63%);
+  background-size: 400% 100%;
+  border-radius: 4px;
+  animation: company-card-loading 1.4s ease infinite;
+}
+
+.company-card__skeleton span:nth-child(2) {
+  width: 82%;
+}
+
+.company-card__skeleton span:nth-child(3) {
+  width: 58%;
+}
+
+@keyframes company-card-loading {
+  0% { background-position: 100% 50%; }
+  100% { background-position: 0 50%; }
+}
